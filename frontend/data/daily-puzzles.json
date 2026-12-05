@@ -1,0 +1,236 @@
+{
+  "schemaVersion": "1",
+  "puzzles": [
+    {
+      "dateKey": "2026-12-04",
+      "rows": [
+        "placement_prejury",
+        "challenge_won_gross_food_challenge",
+        "tribe_color_purple"
+      ],
+      "cols": [
+        "status_played_three_plus_seasons",
+        "placement_merge",
+        "placement_winner"
+      ],
+      "metadata": {
+        "source": "random-curation-seeded",
+        "seed": 4167741897,
+        "difficultyPoints": 9,
+        "difficultyTarget": "6-9",
+        "status": "live",
+        "updatedAt": "2026-12-04T19:51:31.500Z"
+      }
+    },
+    {
+      "dateKey": "2026-12-05",
+      "rows": [
+        "status_returning",
+        "challenge_participated_gross_food_challenge",
+        "votes_against_season_10plus"
+      ],
+      "cols": [
+        "immunity_season_3plus",
+        "used_hidden_immunity_idol",
+        "confessional_highest_season"
+      ],
+      "metadata": {
+        "source": "random-curation-seeded",
+        "seed": 1113962536,
+        "difficultyPoints": 10,
+        "difficultyTarget": "7-10",
+        "status": "scheduled",
+        "updatedAt": "2026-12-04T19:51:31.500Z"
+      }
+    },
+    {
+      "dateKey": "2026-12-06",
+      "rows": [
+        "played_in_nicaragua",
+        "juror_not_voted_winner",
+        "tribe_color_blue"
+      ],
+      "cols": [
+        "immunity_career_0",
+        "format_re_entry",
+        "held_hidden_immunity_idol"
+      ],
+      "metadata": {
+        "source": "random-curation-seeded",
+        "seed": 2682803035,
+        "difficultyPoints": 9,
+        "difficultyTarget": "7-10",
+        "status": "scheduled",
+        "updatedAt": "2026-12-04T19:51:31.500Z"
+      }
+    },
+    {
+      "dateKey": "2026-12-07",
+      "rows": [
+        "format_all_new_players",
+        "format_battle_of_the_sexes",
+        "votes_against_career_5plus"
+      ],
+      "cols": [
+        "immunity_season_2plus",
+        "confessionals_career_50plus",
+        "confessionals_career_60plus"
+      ],
+      "metadata": {
+        "source": "random-curation-seeded",
+        "seed": 170399970,
+        "difficultyPoints": 11,
+        "difficultyTarget": "7-11",
+        "status": "scheduled",
+        "updatedAt": "2026-12-04T19:51:31.500Z"
+      }
+    },
+    {
+      "dateKey": "2026-12-08",
+      "rows": [
+        "confessionals_career_20plus",
+        "tribe_color_green",
+        "age_played_in_20s"
+      ],
+      "cols": [
+        "immunity_career_3plus",
+        "challenge_won_simmotion",
+        "votes_against_career_3plus"
+      ],
+      "metadata": {
+        "source": "random-curation-seeded",
+        "seed": 2916564269,
+        "difficultyPoints": 14,
+        "difficultyTarget": "12+",
+        "status": "scheduled",
+        "updatedAt": "2026-12-04T19:51:31.500Z"
+      }
+    },
+    {
+      "dateKey": "2026-12-09",
+      "rows": [
+        "placement_preftc",
+        "immunity_1plus",
+        "played_in_mainland_asia"
+      ],
+      "cols": [
+        "placement_first_boot",
+        "season_US29",
+        "season_US38"
+      ],
+      "metadata": {
+        "source": "random-curation-seeded",
+        "seed": 630251328,
+        "difficultyPoints": 6,
+        "difficultyTarget": "6",
+        "status": "scheduled",
+        "updatedAt": "2026-12-04T19:51:31.500Z"
+      }
+    },
+    {
+      "dateKey": "2026-12-10",
+      "rows": [
+        "placement_ftc",
+        "placement_jury",
+        "immunity_season_0"
+      ],
+      "cols": [
+        "immunity_career_2plus",
+        "used_steal_a_vote",
+        "votes_against_season_6plus"
+      ],
+      "metadata": {
+        "source": "random-curation-seeded",
+        "seed": 4232014990,
+        "difficultyPoints": 7,
+        "difficultyTarget": "6-8",
+        "status": "scheduled",
+        "updatedAt": "2026-12-04T19:51:31.500Z"
+      }
+    },
+    {
+      "dateKey": "2026-12-11",
+      "rows": [
+        "held_shot_in_the_dark",
+        "confessionals_career_80plus",
+        "status_one_time_player"
+      ],
+      "cols": [
+        "placement_neverjury",
+        "played_in_central_america",
+        "votes_against_career_8plus"
+      ],
+      "metadata": {
+        "source": "random-curation-seeded",
+        "seed": 598642855,
+        "difficultyPoints": 9,
+        "difficultyTarget": "6-9",
+        "status": "scheduled",
+        "updatedAt": "2026-12-04T19:51:31.500Z"
+      }
+    },
+    {
+      "dateKey": "2026-12-12",
+      "rows": [
+        "played_in_philippines",
+        "confessionals_season_70plus",
+        "tribe_color_orange"
+      ],
+      "cols": [
+        "immunity_career_4plus",
+        "season_US34",
+        "fail_hidden_immunity_idol"
+      ],
+      "metadata": {
+        "source": "random-curation-seeded",
+        "seed": 738451060,
+        "difficultyPoints": 10,
+        "difficultyTarget": "7-10",
+        "status": "scheduled",
+        "updatedAt": "2026-12-04T19:51:31.500Z"
+      }
+    },
+    {
+      "dateKey": "2026-12-13",
+      "rows": [
+        "exit_medevac",
+        "season_US27",
+        "played_in_africa"
+      ],
+      "cols": [
+        "placement_premerge",
+        "votes_against_season_4plus",
+        "tribe_color_red"
+      ],
+      "metadata": {
+        "source": "random-curation-seeded",
+        "seed": 4255804245,
+        "difficultyPoints": 9,
+        "difficultyTarget": "7-10",
+        "status": "scheduled",
+        "updatedAt": "2026-12-04T19:51:31.500Z"
+      }
+    },
+    {
+      "dateKey": "2026-12-14",
+      "rows": [
+        "placement_prejury",
+        "held_hidden_immunity_idol",
+        "juror_voted_winner"
+      ],
+      "cols": [
+        "placement_third",
+        "played_in_brazil",
+        "votes_against_career_10plus"
+      ],
+      "metadata": {
+        "source": "random-curation-seeded",
+        "seed": 426319730,
+        "difficultyPoints": 8,
+        "difficultyTarget": "7-11",
+        "status": "scheduled",
+        "updatedAt": "2026-12-04T19:51:31.500Z"
+      }
+    }
+  ]
+}
