@@ -1,0 +1,236 @@
+{
+  "schemaVersion": "1",
+  "puzzles": [
+    {
+      "dateKey": "2026-12-11",
+      "rows": [
+        "held_shot_in_the_dark",
+        "confessionals_career_80plus",
+        "status_one_time_player"
+      ],
+      "cols": [
+        "placement_neverjury",
+        "played_in_central_america",
+        "votes_against_career_8plus"
+      ],
+      "metadata": {
+        "source": "random-curation-seeded",
+        "seed": 598642855,
+        "difficultyPoints": 9,
+        "difficultyTarget": "6-9",
+        "status": "live",
+        "updatedAt": "2026-12-12T04:27:16.242Z"
+      }
+    },
+    {
+      "dateKey": "2026-12-12",
+      "rows": [
+        "played_in_philippines",
+        "confessionals_season_70plus",
+        "tribe_color_orange"
+      ],
+      "cols": [
+        "immunity_career_4plus",
+        "season_US34",
+        "fail_hidden_immunity_idol"
+      ],
+      "metadata": {
+        "source": "random-curation-seeded",
+        "seed": 738451060,
+        "difficultyPoints": 10,
+        "difficultyTarget": "7-10",
+        "status": "scheduled",
+        "updatedAt": "2026-12-12T04:27:16.242Z"
+      }
+    },
+    {
+      "dateKey": "2026-12-13",
+      "rows": [
+        "exit_medevac",
+        "season_US27",
+        "played_in_africa"
+      ],
+      "cols": [
+        "placement_premerge",
+        "votes_against_season_4plus",
+        "tribe_color_red"
+      ],
+      "metadata": {
+        "source": "random-curation-seeded",
+        "seed": 4255804245,
+        "difficultyPoints": 9,
+        "difficultyTarget": "7-10",
+        "status": "scheduled",
+        "updatedAt": "2026-12-12T04:27:16.242Z"
+      }
+    },
+    {
+      "dateKey": "2026-12-14",
+      "rows": [
+        "placement_prejury",
+        "held_hidden_immunity_idol",
+        "juror_voted_winner"
+      ],
+      "cols": [
+        "placement_third",
+        "played_in_brazil",
+        "votes_against_career_10plus"
+      ],
+      "metadata": {
+        "source": "random-curation-seeded",
+        "seed": 426319730,
+        "difficultyPoints": 8,
+        "difficultyTarget": "7-11",
+        "status": "scheduled",
+        "updatedAt": "2026-12-12T04:27:16.242Z"
+      }
+    },
+    {
+      "dateKey": "2026-12-15",
+      "rows": [
+        "challenge_participated_gross_food_challenge",
+        "confessionals_season_50plus",
+        "age_oldest_player"
+      ],
+      "cols": [
+        "format_re_entry",
+        "challenge_participated_simmotion",
+        "votes_against_career_12plus"
+      ],
+      "metadata": {
+        "source": "random-curation-seeded",
+        "seed": 3870877355,
+        "difficultyPoints": 13,
+        "difficultyTarget": "12+",
+        "status": "scheduled",
+        "updatedAt": "2026-12-12T04:27:16.242Z"
+      }
+    },
+    {
+      "dateKey": "2026-12-16",
+      "rows": [
+        "placement_merge",
+        "placement_nevermerge",
+        "format_all_returning_players"
+      ],
+      "cols": [
+        "immunity_career_0",
+        "season_US06",
+        "season_US49"
+      ],
+      "metadata": {
+        "source": "random-curation-seeded",
+        "seed": 4276323979,
+        "difficultyPoints": 6,
+        "difficultyTarget": "6",
+        "status": "scheduled",
+        "updatedAt": "2026-12-12T04:27:16.242Z"
+      }
+    },
+    {
+      "dateKey": "2026-12-17",
+      "rows": [
+        "status_returning",
+        "played_in_fiji",
+        "votes_against_season_8plus"
+      ],
+      "cols": [
+        "season_US11",
+        "season_US13",
+        "season_US24"
+      ],
+      "metadata": {
+        "source": "random-curation-seeded",
+        "seed": 630639513,
+        "difficultyPoints": 7,
+        "difficultyTarget": "6-8",
+        "status": "scheduled",
+        "updatedAt": "2026-12-12T04:27:16.242Z"
+      }
+    },
+    {
+      "dateKey": "2026-12-18",
+      "rows": [
+        "placement_jury",
+        "immunity_career_2plus",
+        "confessionals_career_60plus"
+      ],
+      "cols": [
+        "season_US38",
+        "format_fans_vs_favorites",
+        "used_hidden_immunity_idol"
+      ],
+      "metadata": {
+        "source": "random-curation-seeded",
+        "seed": 417470870,
+        "difficultyPoints": 8,
+        "difficultyTarget": "6-9",
+        "status": "scheduled",
+        "updatedAt": "2026-12-12T04:27:16.242Z"
+      }
+    },
+    {
+      "dateKey": "2026-12-19",
+      "rows": [
+        "placement_neverjury",
+        "season_US50",
+        "played_in_central_america"
+      ],
+      "cols": [
+        "immunity_season_0",
+        "journey_went",
+        "tribe_color_purple"
+      ],
+      "metadata": {
+        "source": "random-curation-seeded",
+        "seed": 3005265327,
+        "difficultyPoints": 9,
+        "difficultyTarget": "7-10",
+        "status": "scheduled",
+        "updatedAt": "2026-12-12T04:27:16.242Z"
+      }
+    },
+    {
+      "dateKey": "2026-12-20",
+      "rows": [
+        "season_US10",
+        "season_US18",
+        "played_in_philippines"
+      ],
+      "cols": [
+        "immunity_1plus",
+        "confessionals_career_40plus",
+        "auction_item_won"
+      ],
+      "metadata": {
+        "source": "random-curation-seeded",
+        "seed": 2793393699,
+        "difficultyPoints": 10,
+        "difficultyTarget": "7-10",
+        "status": "scheduled",
+        "updatedAt": "2026-12-12T04:27:16.242Z"
+      }
+    },
+    {
+      "dateKey": "2026-12-21",
+      "rows": [
+        "format_mix_of_new_and_returning_players",
+        "held_extra_vote",
+        "age_youngest_player"
+      ],
+      "cols": [
+        "immunity_career_3plus",
+        "votes_against_career_5plus",
+        "confessionals_season_30plus"
+      ],
+      "metadata": {
+        "source": "random-curation-seeded",
+        "seed": 3766342762,
+        "difficultyPoints": 11,
+        "difficultyTarget": "7-11",
+        "status": "scheduled",
+        "updatedAt": "2026-12-12T04:27:16.242Z"
+      }
+    }
+  ]
+}
