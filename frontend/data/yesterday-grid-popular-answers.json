@@ -1,0 +1,584 @@
+{
+  "schemaVersion": "2",
+  "generatedAt": "2027-01-02T17:35:46.587Z",
+  "puzzleDate": "2027-01-01",
+  "rows": [
+    "placement_winner",
+    "challenge_won_gross_food_challenge",
+    "confessionals_career_40plus"
+  ],
+  "cols": [
+    "format_all_returning_players",
+    "played_in_australia",
+    "played_in_philippines"
+  ],
+  "cells": {
+    "0,0": {
+      "topAnswers": [
+        {
+          "name": "Amber",
+          "castawayId": "US0027",
+          "count": 7,
+          "correctCount": 7
+        },
+        {
+          "name": "Dee Valladares",
+          "castawayId": "US0666",
+          "count": 6,
+          "correctCount": 6
+        },
+        {
+          "name": "Tina Wesson",
+          "castawayId": "US0032",
+          "count": 4,
+          "correctCount": 4
+        },
+        {
+          "name": "Aubry",
+          "castawayId": "US0477",
+          "count": 3,
+          "correctCount": 3
+        },
+        {
+          "name": "David Genat",
+          "castawayId": "AU0086",
+          "count": 3,
+          "correctCount": 3
+        },
+        {
+          "name": "Adam Klein",
+          "castawayId": "US0498",
+          "count": 2,
+          "correctCount": 2
+        },
+        {
+          "name": "Wendell",
+          "castawayId": "US0536",
+          "count": 2,
+          "correctCount": 2
+        },
+        {
+          "name": "Danni",
+          "castawayId": "US0166",
+          "count": 1,
+          "correctCount": 1
+        },
+        {
+          "name": "Dino",
+          "castawayId": "SA0133",
+          "count": 1,
+          "correctCount": 1
+        },
+        {
+          "name": "Parvati",
+          "castawayId": "US0197",
+          "count": 1,
+          "correctCount": 1
+        },
+        {
+          "name": "Sarah Lacina",
+          "castawayId": "US0414",
+          "count": 1,
+          "correctCount": 1
+        },
+        {
+          "name": "Savannah",
+          "castawayId": "US0747",
+          "count": 1,
+          "correctCount": 1
+        },
+        {
+          "name": "Tony Vlachos",
+          "castawayId": "US0424",
+          "count": 1,
+          "correctCount": 1
+        }
+      ],
+      "totalGuesses": 33
+    },
+    "0,1": {
+      "topAnswers": [
+        {
+          "name": "Tina Wesson",
+          "castawayId": "US0032",
+          "count": 15,
+          "correctCount": 15
+        },
+        {
+          "name": "Amber",
+          "castawayId": "US0027",
+          "count": 13,
+          "correctCount": 13
+        },
+        {
+          "name": "Hayley",
+          "castawayId": "AU0119",
+          "count": 3,
+          "correctCount": 3
+        }
+      ],
+      "totalGuesses": 31
+    },
+    "0,2": {
+      "topAnswers": [
+        {
+          "name": "Denise Stapley",
+          "castawayId": "US0386",
+          "count": 17,
+          "correctCount": 17
+        },
+        {
+          "name": "Tina Wesson",
+          "castawayId": "US0032",
+          "count": 6,
+          "correctCount": 6
+        },
+        {
+          "name": "Tom Swartz",
+          "castawayId": "SA0105",
+          "count": 3,
+          "correctCount": 3
+        },
+        {
+          "name": "Aras",
+          "castawayId": "US0182",
+          "count": 2,
+          "correctCount": 2
+        },
+        {
+          "name": "Cochran",
+          "castawayId": "US0348",
+          "count": 2,
+          "correctCount": 2
+        },
+        {
+          "name": "Tony Vlachos",
+          "castawayId": "US0424",
+          "count": 1,
+          "correctCount": 1
+        },
+        {
+          "name": "Tyson Apostol",
+          "castawayId": "US0274",
+          "count": 1,
+          "correctCount": 1
+        }
+      ],
+      "totalGuesses": 32
+    },
+    "1,0": {
+      "topAnswers": [
+        {
+          "name": "Richard Hatch",
+          "castawayId": "US0016",
+          "count": 6,
+          "correctCount": 6
+        },
+        {
+          "name": "Tasha",
+          "castawayId": "US0419",
+          "count": 4,
+          "correctCount": 4
+        },
+        {
+          "name": "Andrew Savage",
+          "castawayId": "US0105",
+          "count": 3,
+          "correctCount": 3
+        },
+        {
+          "name": "James Clement",
+          "castawayId": "US0231",
+          "count": 3,
+          "correctCount": 3
+        },
+        {
+          "name": "Parvati",
+          "castawayId": "US0197",
+          "count": 3,
+          "correctCount": 0
+        },
+        {
+          "name": "Keith Nale",
+          "castawayId": "US0439",
+          "count": 2,
+          "correctCount": 2
+        },
+        {
+          "name": "Kelley",
+          "castawayId": "US0429",
+          "count": 2,
+          "correctCount": 2
+        },
+        {
+          "name": "Kimmi",
+          "castawayId": "US0021",
+          "count": 2,
+          "correctCount": 2
+        },
+        {
+          "name": "Tyson Apostol",
+          "castawayId": "US0274",
+          "count": 2,
+          "correctCount": 0
+        },
+        {
+          "name": "Alicia Calaway",
+          "castawayId": "US0024",
+          "count": 1,
+          "correctCount": 1
+        },
+        {
+          "name": "Boston Rob",
+          "castawayId": "US0055",
+          "count": 1,
+          "correctCount": 0
+        },
+        {
+          "name": "Ozzy",
+          "castawayId": "US0201",
+          "count": 1,
+          "correctCount": 0
+        },
+        {
+          "name": "Sandra",
+          "castawayId": "US0112",
+          "count": 1,
+          "correctCount": 0
+        },
+        {
+          "name": "Stephen Fishbach",
+          "castawayId": "US0280",
+          "count": 1,
+          "correctCount": 1
+        },
+        {
+          "name": "Tom Buchanan",
+          "castawayId": "US0045",
+          "count": 1,
+          "correctCount": 1
+        }
+      ],
+      "totalGuesses": 33
+    },
+    "1,1": {
+      "topAnswers": [
+        {
+          "name": "Elisabeth",
+          "castawayId": "US0029",
+          "count": 8,
+          "correctCount": 8
+        },
+        {
+          "name": "Colby",
+          "castawayId": "US0031",
+          "count": 7,
+          "correctCount": 0
+        },
+        {
+          "name": "Kimmi",
+          "castawayId": "US0021",
+          "count": 5,
+          "correctCount": 5
+        },
+        {
+          "name": "Jeff Varner",
+          "castawayId": "US0023",
+          "count": 3,
+          "correctCount": 3
+        },
+        {
+          "name": "Kim P.",
+          "castawayId": "US0043",
+          "count": 2,
+          "correctCount": 0
+        },
+        {
+          "name": "Sandra",
+          "castawayId": "US0112",
+          "count": 2,
+          "correctCount": 0
+        },
+        {
+          "name": "Alicia Calaway",
+          "castawayId": "US0024",
+          "count": 1,
+          "correctCount": 1
+        },
+        {
+          "name": "Nick Brown",
+          "castawayId": "US0026",
+          "count": 1,
+          "correctCount": 1
+        },
+        {
+          "name": "Rodger",
+          "castawayId": "US0028",
+          "count": 1,
+          "correctCount": 1
+        }
+      ],
+      "totalGuesses": 30
+    },
+    "1,2": {
+      "topAnswers": [
+        {
+          "name": "Cochran",
+          "castawayId": "US0348",
+          "count": 12,
+          "correctCount": 12
+        },
+        {
+          "name": "Laura M.",
+          "castawayId": "US0292",
+          "count": 4,
+          "correctCount": 4
+        },
+        {
+          "name": "Michael Skupin",
+          "castawayId": "US0022",
+          "count": 3,
+          "correctCount": 3
+        },
+        {
+          "name": "Monica Culpepper",
+          "castawayId": "US0358",
+          "count": 3,
+          "correctCount": 3
+        },
+        {
+          "name": "Abi-Maria",
+          "castawayId": "US0383",
+          "count": 2,
+          "correctCount": 0
+        },
+        {
+          "name": "Jonathan Penner",
+          "castawayId": "US0196",
+          "count": 2,
+          "correctCount": 0
+        },
+        {
+          "name": "Malcolm",
+          "castawayId": "US0384",
+          "count": 1,
+          "correctCount": 0
+        },
+        {
+          "name": "Tyson Apostol",
+          "castawayId": "US0274",
+          "count": 1,
+          "correctCount": 0
+        }
+      ],
+      "totalGuesses": 28
+    },
+    "2,0": {
+      "topAnswers": [
+        {
+          "name": "Angelina",
+          "castawayId": "US0554",
+          "count": 4,
+          "correctCount": 4
+        },
+        {
+          "name": "Boston Rob",
+          "castawayId": "US0055",
+          "count": 4,
+          "correctCount": 4
+        },
+        {
+          "name": "Jerri",
+          "castawayId": "US0025",
+          "count": 3,
+          "correctCount": 3
+        },
+        {
+          "name": "Rupert",
+          "castawayId": "US0107",
+          "count": 3,
+          "correctCount": 3
+        },
+        {
+          "name": "Cirie",
+          "castawayId": "US0179",
+          "count": 2,
+          "correctCount": 2
+        },
+        {
+          "name": "Kim Spradlin-Wolfe",
+          "castawayId": "US0371",
+          "count": 2,
+          "correctCount": 2
+        },
+        {
+          "name": "Savannah",
+          "castawayId": "US0747",
+          "count": 2,
+          "correctCount": 2
+        },
+        {
+          "name": "Tasha",
+          "castawayId": "US0419",
+          "count": 2,
+          "correctCount": 2
+        },
+        {
+          "name": "Andrea",
+          "castawayId": "US0333",
+          "count": 1,
+          "correctCount": 1
+        },
+        {
+          "name": "Aubry",
+          "castawayId": "US0477",
+          "count": 1,
+          "correctCount": 1
+        },
+        {
+          "name": "Brooke Jowett",
+          "castawayId": "AU0018",
+          "count": 1,
+          "correctCount": 1
+        },
+        {
+          "name": "Ciera",
+          "castawayId": "US0406",
+          "count": 1,
+          "correctCount": 1
+        },
+        {
+          "name": "Jeff Varner",
+          "castawayId": "US0023",
+          "count": 1,
+          "correctCount": 1
+        },
+        {
+          "name": "Jenna L.",
+          "castawayId": "US0009",
+          "count": 1,
+          "correctCount": 1
+        },
+        {
+          "name": "Parvati",
+          "castawayId": "US0197",
+          "count": 1,
+          "correctCount": 1
+        },
+        {
+          "name": "Rob C.",
+          "castawayId": "US0094",
+          "count": 1,
+          "correctCount": 1
+        },
+        {
+          "name": "Sarah Lacina",
+          "castawayId": "US0414",
+          "count": 1,
+          "correctCount": 1
+        }
+      ],
+      "totalGuesses": 31
+    },
+    "2,1": {
+      "topAnswers": [
+        {
+          "name": "Colby",
+          "castawayId": "US0031",
+          "count": 11,
+          "correctCount": 11
+        },
+        {
+          "name": "Jerri",
+          "castawayId": "US0025",
+          "count": 10,
+          "correctCount": 10
+        },
+        {
+          "name": "Alicia Calaway",
+          "castawayId": "US0024",
+          "count": 3,
+          "correctCount": 3
+        },
+        {
+          "name": "Amber",
+          "castawayId": "US0027",
+          "count": 2,
+          "correctCount": 2
+        },
+        {
+          "name": "Jeff Varner",
+          "castawayId": "US0023",
+          "count": 2,
+          "correctCount": 2
+        },
+        {
+          "name": "Emmett",
+          "castawayId": "AU0112",
+          "count": 1,
+          "correctCount": 1
+        },
+        {
+          "name": "George",
+          "castawayId": "AU0118",
+          "count": 1,
+          "correctCount": 1
+        },
+        {
+          "name": "Tina Wesson",
+          "castawayId": "US0032",
+          "count": 1,
+          "correctCount": 1
+        }
+      ],
+      "totalGuesses": 31
+    },
+    "2,2": {
+      "topAnswers": [
+        {
+          "name": "Malcolm",
+          "castawayId": "US0384",
+          "count": 16,
+          "correctCount": 16
+        },
+        {
+          "name": "Ciera",
+          "castawayId": "US0406",
+          "count": 4,
+          "correctCount": 4
+        },
+        {
+          "name": "Jonathan Penner",
+          "castawayId": "US0196",
+          "count": 3,
+          "correctCount": 3
+        },
+        {
+          "name": "Kassandra McQuillen",
+          "castawayId": "US0422",
+          "count": 2,
+          "correctCount": 2
+        },
+        {
+          "name": "Dawn",
+          "castawayId": "US0346",
+          "count": 1,
+          "correctCount": 1
+        },
+        {
+          "name": "Lisa Whelchel",
+          "castawayId": "US0385",
+          "count": 1,
+          "correctCount": 1
+        },
+        {
+          "name": "Werner",
+          "castawayId": "SA0102",
+          "count": 1,
+          "correctCount": 1
+        }
+      ],
+      "totalGuesses": 28
+    }
+  }
+}
